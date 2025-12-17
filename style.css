@@ -56,7 +56,9 @@ header.enterance-header {
 /*main.html*/
 
 .item-list {
-  padding: 1rem;
+  font-family: "Barlow", sans-serif;
+  font-weight: 500;
+  padding: 0.5rem;
   background-color: white;
   display: flex;
   flex-direction: row;
@@ -66,6 +68,7 @@ header.enterance-header {
 
 .item-list a {
   gap: 1.1rem;
+  padding: 0.5rem;
   display: flex;
   flex-direction: row;
   justify-content: center;
@@ -76,4 +79,191 @@ header.enterance-header {
 
 body {
   background-color: #FAF7F2;
+}
+main{
+  padding: 3rem;
+}
+
+.card-select {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.major-card {
+  background-image: url("./assets/iteration-2/cta/kart-1.png");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  color: white;
+  width: 30rem;
+  height: 25rem;
+  border-radius: 10px;
+}
+
+.major-card h1 {
+  font-size: 4rem;
+  margin: 2rem;
+  margin-bottom: 0;
+}
+
+.major-card p,
+.btn-secondary {
+  font-family: "Barlow", sans-serif;
+  font-weight: 500;
+  margin: 2rem;
+  margin-top: 0.5rem;
+}
+
+.minor-card-display {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.minor-card-1 {
+  background-image: url("./assets/iteration-2/cta/kart-2.png");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  width: 30rem;
+  height: 12.4rem;
+  border-radius: 10px;
+}
+
+.minor-card-1 h1 {
+  font-family: "Barlow", sans-serif;
+  margin: 1.5rem;
+  font-weight: 300;
+  color: white;
+}
+
+.minor-card-2 {
+  background-image: url("./assets/iteration-2/cta/kart-3.png");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  width: 30rem;
+  height: 12.4rem;
+  border-radius: 10px;
+}
+
+.minor-card-2 h1 {
+  font-family: "Barlow", sans-serif;
+  margin: 1.5rem;
+}
+
+.minor-card-2 span {
+  font-family: "Barlow", sans-serif;
+}
+
+.btn-secondary {
+  font-family: "Barlow", sans-serif;
+  background-color: white;
+  color: red;
+  text-decoration: none;
+  padding: 1rem 2rem;
+  border-radius: 1.5rem;
+  font-weight: 600;
+}
+
+.btn-secondary:hover {
+  background-color: red;
+  color: white;
+
+}
+
+/*Menu-order-selection*/
+
+.big-primary-text {
+  font-family: "Barlow", sans-serif;
+  font-weight: 600;
+  text-align: center;
+  font-size: 2.5rem;
+  font-style: normal;
+  color: black;
+}
+
+.addition-red-text {
+  font-family: Satisfy;
+  font-size: 1.9rem;
+  color: red;
+}
+
+.order-header-text {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  margin-top: 2.5rem;
+}
+
+/*item-selection modified*/
+
+.item-list-pill {
+  font-family: "Barlow", sans-serif;
+  font-weight: 500;
+  padding: 1.5rem;
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  gap: 3.3rem;
+}
+
+.item-list-pill a {
+  padding: 1rem;
+  gap: 0.5rem;
+  background-color: white;
+  border-radius: 50px;
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  text-decoration: none;
+  color: black;
+}
+
+.item-list-pill a:hover {
+  background-color: #292929;
+  color: white;
+}
+
+.order-cards {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  gap: 2rem;
+}
+
+.order-card {
+  background-color: white;
+  font-family: "Barlow", sans-serif;
+  padding: 2rem;
+}
+
+.order-card h3 {
+  font-weight: 600;
+  padding-left: 1rem;
+}
+
+.comment-rate {
+  margin: 1rem;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  gap: 10rem;
+}
+
+.order-info {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+/*footer*/
+footer{
+  background-color:  #292929;
+  padding: 15rem;
 }
