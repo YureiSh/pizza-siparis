@@ -1,9 +1,3 @@
-* {
-  margin: 0;
-  padding: 0;
-  box-sizing: border-box;
-}
-
 .logo-enterance {
   padding-top: 2.5rem;
   padding-bottom: 2rem;
@@ -77,10 +71,16 @@ header.enterance-header {
   color: black;
 }
 
-body {
+body,
+html {
   background-color: #FAF7F2;
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  overflow-x: hidden;
 }
-main{
+
+main {
   padding: 3rem;
 }
 
@@ -240,7 +240,9 @@ main{
 .order-card {
   background-color: white;
   font-family: "Barlow", sans-serif;
-  padding: 2rem;
+  object-fit: cover;
+  display: block;
+  padding: 1rem;
 }
 
 .order-card h3 {
@@ -263,7 +265,169 @@ main{
 }
 
 /*footer*/
-footer{
-  background-color:  #292929;
-  padding: 15rem;
+footer {
+  background-color: #292929;
+  font-family: "Barlow", sans-serif;
+  color: white;
+  padding: 6rem 6rem 0 6rem;
+}
+
+.footer-section {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  gap: 6rem;
+}
+
+footer ul {
+  padding: 2rem 0 0 0;
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+footer li img {
+  object-fit: cover;
+}
+
+footer li {
+  display: flex;
+  flex-direction: row;
+  gap: 1rem;
+}
+
+.instagram h3 {
+  margin: 0 0 2rem 0;
+  font-size: 1.2rem;
+  font-weight: 700;
+}
+
+.instagram-photos {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1rem;
+}
+
+.menu-list {
+  padding: 2rem 0 0 0;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.hot-menu {
+  padding-top: 4.5rem;
+}
+
+.instagram {
+  padding-top: 4.5rem;
+}
+
+.trademark {
+  margin-top: 2rem;
+  padding-bottom: 2rem;
+  display: flex;
+  justify-content: space-around;
+}
+
+/*Media*/
+@media(max-width:600px) {
+  header.enterance-header {
+    background-image: url("./assets/iteration-1/home-banner.png");
+    min-height: 100vh;
+    background-size: auto;
+  }
+
+  .addition-yellow-text {
+    display: none;
+  }
+
+  .big-white-text {
+    padding: 0 1rem;
+    font-size: 4rem;
+  }
+
+  .logo-enterance {
+    width: 75%;
+    padding-top: 4rem;
+    padding-bottom: 1rem;
+  }
+
+  /*Index bitti*/
+  .item-list {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 0;
+  }
+
+  .item-list a {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    text-decoration: none;
+    color: #000;
+  }
+
+  .item-list a img {
+    width: 40px;
+    height: 40px;
+    object-fit: contain;
+    flex-shrink: 0;
+  }
+
+  /*itemlist bitti*/
+  .card-select {
+    display: flex;
+    flex-direction: column;
+  }
+
+  .major-card {
+    width: 100%;
+    min-width: 20rem;
+  }
+
+  .minor-card-1 {
+    width: 100%;
+  }
+
+  .minor-card-2 {
+    width: 100%;
+  }
+
+  .minor-card-display {
+    min-width: 20rem;
+  }
+
+  /*major-minor card bitti*/
+  .item-list-pill {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 0;
+  }
+
+  .order-cards {
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+
+  }
+
+  .order-card img {
+    width: 100%;
+    height: 15rem;
+    object-fit: cover;
+    display: block;
+  }
+
+  /*order-cardlar bitti*/
+  .footer-section {
+    display: flex;
+    flex-direction: column;
+    gap: 0rem;
+  }
+
+  footer {
+    padding-left: 3rem;
+  }
 }
