@@ -9,6 +9,7 @@
   font-family: "Barlow", sans-serif;
   font-weight: 300;
   text-align: center;
+  margin: 0 auto;
   font-size: 4.5rem;
   font-style: normal;
   text-transform: uppercase;
@@ -16,6 +17,7 @@
 }
 
 .addition-yellow-text {
+  margin: 0 auto;
   font-family: Satisfy;
   font-size: 1.9rem;
   color: #FDC913;
@@ -251,11 +253,10 @@ main {
 }
 
 .comment-rate {
-  margin: 1rem;
   display: flex;
-  flex-direction: row;
+  width: 100%;
+  margin-right: 35px;
   justify-content: space-between;
-  gap: 10rem;
 }
 
 .order-info {
@@ -269,7 +270,7 @@ footer {
   background-color: #292929;
   font-family: "Barlow", sans-serif;
   color: white;
-  padding: 6rem 6rem 0 6rem;
+  padding: 6rem 3rem 0 6rem;
 }
 
 .footer-section {
@@ -289,12 +290,18 @@ footer ul {
 
 footer li img {
   object-fit: cover;
+  width: 40px;
+  height: 40px;
 }
 
 footer li {
   display: flex;
   flex-direction: row;
   gap: 1rem;
+}
+
+footer i{
+  margin-top: 1.1rem;
 }
 
 .instagram h3 {
@@ -304,24 +311,29 @@ footer li {
 }
 
 .instagram-photos {
-  display: grid;
-  grid-template-columns: repeat(3, 1fr);
+  padding-top: 1rem;
+  display: flex;
+  flex-wrap: wrap;
   gap: 1rem;
+}
+.instagram-photos img {
+  width: 25%;
+  box-sizing: border-box;
 }
 
 .menu-list {
-  padding: 2rem 0 0 0;
+  padding: 1rem;
   display: flex;
   flex-direction: column;
   gap: 1rem;
 }
 
 .hot-menu {
-  padding-top: 4.5rem;
+  padding-top: 3rem;
 }
 
 .instagram {
-  padding-top: 4.5rem;
+  padding-top: 4rem;
 }
 
 .trademark {
@@ -332,7 +344,7 @@ footer li {
 }
 
 /*Media*/
-@media(max-width:600px) {
+@media(max-width:950px) {
   header.enterance-header {
     background-image: url("./assets/iteration-1/home-banner.png");
     min-height: 100vh;
@@ -356,15 +368,18 @@ footer li {
 
   /*Index bitti*/
   .item-list {
-    display: grid;
-    grid-template-columns: repeat(2, 1fr);
-    gap: 0;
+    display: flex; /**/
+    flex-direction: row;
+    justify-content: center;
+    flex-wrap: wrap;
+    row-gap: 29px;
   }
 
   .item-list a {
     display: flex;
-    align-items: center;
-    gap: 0.5rem;
+    width: 30%;
+    gap: 17px;
+    justify-content: left;
     text-decoration: none;
     color: #000;
   }
@@ -376,6 +391,15 @@ footer li {
     flex-shrink: 0;
   }
 
+/*
+  .item-list a:nth-child(odd) {
+    justify-content: right;
+}
+  .item-list a:nth-child(even) {
+    justify-content: left;
+}
+*/
+
   /*itemlist bitti*/
   .card-select {
     display: flex;
@@ -385,6 +409,7 @@ footer li {
   .major-card {
     width: 100%;
     min-width: 20rem;
+    max-width: 20rem;
   }
 
   .minor-card-1 {
@@ -407,6 +432,8 @@ footer li {
   }
 
   .order-cards {
+    margin: 0 auto;
+    max-width: 75%;
     display: flex;
     flex-direction: column;
     overflow: hidden;
@@ -414,8 +441,8 @@ footer li {
   }
 
   .order-card img {
-    width: 100%;
-    height: 15rem;
+    margin: 0 auto;
+    max-width: 75%;
     object-fit: cover;
     display: block;
   }
@@ -426,6 +453,10 @@ footer li {
     flex-direction: column;
     gap: 0rem;
   }
+
+  .trademark {
+  justify-content: space-between;
+}
 
   footer {
     padding-left: 3rem;
